@@ -55,7 +55,7 @@ In the next version the model is a setting. Since every agent talks to an OpenAI
 | `qwen4` | Qwen4-35B-A3B (same model, for a fair local vs. cloud comparison) | OpenRouter |
 | `qwen3.8-flash`, `gemini-flash`, `gemini-flash-lite`, `deepseek-flash`, `gpt-luna` | Qwen 3.8 Flash, Gemini 3.8 Flash and 3.5 Flash-Lite, DeepSeek V4.1 Flash, GPT-6 Luna | OpenRouter |
 
-Every request tells OpenRouter to use only providers that don't store or train on the data (`data_collection: deny`). I'm comparing accuracy (against the same purchase ledger), cost per invoice and speed against the local setup. I also want to see if mixing different models across the six agents gives a better vote than one model at different temperatures.
+Every request tells OpenRouter to use only providers that don't store or train on the data (`data_collection: deny`). I'm comparing accuracy (against the same purchase ledger), cost per invoice and speed against the local setup. I also want to see if mixing different models across the six agents gives a better vote than one model at different temperatures or different system_prompts
 
 ## Results
 
