@@ -43,9 +43,7 @@ I built it to run entirely on my own machine, with no cloud services:
 | Model | Qwen4-35B-A3B (Mixture of Experts: 35B parameters, about 3B active per token), 4-bit quantized (Q4_K_M GGUF) |
 | Serving | llama.cpp behind llama-swap, with an OpenAI-compatible API |
 
-A 35B model doesn't fit in 16 GB of VRAM. To make it work, the attention layers stay on the GPU and the expert layers go to system RAM (`--n-cpu-moe`). The server uses a 64k context shared by 4 parallel slots, so several long invoices can be processed at once, and reasoning is turned off because extraction doesn't need it and it makes answers much faster. The six agents and the reviewer use the same loaded model, so it never has to reload.
-
-Running locally means the invoices never leave the company and each invoice costs nothing to process.
+Running locally means the invoices never leave the company and each invoice costs "almost nothing" to process.
 
 ### Now testing: cloud models through OpenRouter (v10)
 
