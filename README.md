@@ -395,3 +395,7 @@ Both values had already been given by some of the six agents, so they count as c
 ## About
 
 I designed and built the whole system: the architecture, the agents, the math checks and the vote, the evaluation, and the review app, for a real accounts-payable workflow. The source code is private, but I'm happy to walk through it in an interview.
+
+## License
+
+© 2026 Bonvecchiato SRL. Released under the [PolyForm Noncommercial License 1.0.0](LICENSE.md): you may view, study and use this work for **noncommercial** purposes only. Any commercial use requires a separate license from Bonvecchiato SRL.
