@@ -242,9 +242,9 @@ The score of the winner gives the color:
 
 | Score | Color | What it takes in practice |
 |---|---|---|
-| 0.85 or more | 🟢 | All 6 agents agree and the math passes for at least one of them (0.84 + 0.16 × 1/6 = 0.867) |
-| 0.70 to 0.85 | 🟡 | All 6 agree but no math check passes (0.84), or 5 of 6 agree (0.833 at most) |
-| Below 0.70 | 🔴 | The agents are split |
+| 0.85 or more | 🟢 | All 6 agents agree and the math passes for at least one of them: (0.84 × 6/6) + (0.16 × 1/6) = **0.867**. If the math passes for all 6: (0.84 × 6/6) + (0.16 × 6/6) = **1.00** |
+| 0.70 to 0.85 | 🟡 | All 6 agree but no math check passes: (0.84 × 6/6) + (0.16 × 0/6) = **0.84**. Or 5 of 6 agree: from (0.84 × 5/6) + (0.16 × 0/6) = **0.70** up to (0.84 × 5/6) + (0.16 × 5/6) = **0.833** |
+| Below 0.70 | 🔴 | The agents are split. Even at best, with 4 of 6 agreeing and the math passing for those 4: (0.84 × 4/6) + (0.16 × 4/6) = **0.667** |
 
 So agreement is what weighs the most, but agreement alone is not enough for green: the numbers have to add up for at least one agent.
 
