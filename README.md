@@ -1,6 +1,9 @@
 > [!NOTE]
 > This README was written with AI assistance, for documentation purposes only. The design of the system (the agent ensemble, the vote, the math checks, the reviewer agent and its tools, the evaluation against the purchase ledger) and its implementation are my own work, with AI as coding support. LLMs were used to save time writing these docs.
-
+> LA UI fue vibecodeada, pero sigue siendo testeada y forzada contra adversidades :). No considero que haya que tener seriedad, cuidados y formalismo en cosas que no lo requieren. Está en nosotros saber discernir que cosas requieren mucha supervisión y cuidados, y qué cosas no tanto. Siempre fue así, y ahora no cambia. No me concentré en vibecodear una interfaz bella, sino en que funcione y tenga la menor cantidad de bugs posibles. Me enfoco en la funcionalidad y en que quienes carguen los datos tengan una agradable experiencia al hacerlo.
+> Por otro lado, sigo evaluando y tratando de mejorar la cofnianza de los valores extraidos. La idea es minimizar los falsos positivos y tratar de lograr mas indepndencia entre los "agentes". 
+>
+> 
 # Invoice Parser: Multi-Agent LLM System
 
 A system I built to read supplier invoices (PDF) and extract their fiscal data automatically. Six LLM agents read each invoice in parallel, code checks the math and runs a vote, and a reviewer agent fixes the invoices that come out almost right. The admin team only has to look at the fields the system is not sure about.
