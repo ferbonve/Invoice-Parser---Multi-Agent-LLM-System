@@ -222,7 +222,7 @@ Every field ends up with one of three colors:
 |---|---|
 | 🟢 Green | Approved automatically, nobody needs to look at it |
 | 🟡 Yellow | A person should check it |
-| 🔴 Red | A person has to enter it |
+| 🔴 Red | A person should check it more seriously (? |
 
 Amounts and text fields get their color in different ways.
 
