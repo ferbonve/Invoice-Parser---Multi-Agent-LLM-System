@@ -118,7 +118,7 @@ def build_graph():
 
 ## What the admin team sees
 
-The review app opens on the month's list. Invoices with more doubtful fields come first, and the counters show how many fields are 🔴 red (to enter by hand), 🟡 yellow (to check) and how many the reviewer agent already fixed (green ring).
+The "review app" opens in a fisrt menu where the employees can upload the invoices pdfs. Then the invoices are processed immediately and they appear as list. Invoices with more doubtful fields come first, and the counters show how many fields are 🔴 red and 🟡 yellow (both of them are doubtful values that have to be checked) and how many the reviewer agent already fixed (green ring).
 
 ![Invoice list for a month](images/app_list.png)
 
