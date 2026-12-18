@@ -85,7 +85,7 @@ LLMs read messy documents well, but they sometimes make up numbers or misinterpr
 
 The AI only reads; every decision about what to trust is made by code.
 
-The whole flow is one LangGraph graph. This is the function that builds it, straight from the code (node names are in Spanish, like the rest of the project):
+The whole flow is one LangGraph graph. This is the function that builds it, straight from the code.
 
 ```python
 def build_graph():
