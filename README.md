@@ -240,11 +240,16 @@ The winner is chosen in two steps. First, only values that passed the math check
 
 The score of the winner gives the color:
 
-| Score | Color | What it takes in practice |
-|---|---|---|
-| 0.85 or more | 🟢 | All 6 agents agree and the math passes for at least one of them: (0.84 × 6/6) + (0.16 × 1/6) = **0.867**. If the math passes for all 6: (0.84 × 6/6) + (0.16 × 6/6) = **1.00** |
-| 0.70 to 0.85 | 🟡 | All 6 agree but no math check passes: (0.84 × 6/6) + (0.16 × 0/6) = **0.84**. Or 5 of 6 agree: from (0.84 × 5/6) + (0.16 × 0/6) = **0.70** up to (0.84 × 5/6) + (0.16 × 5/6) = **0.833** |
-| Below 0.70 | 🔴 | The agents are split. Even at best, with 4 of 6 agreeing and the math passing for those 4: (0.84 × 4/6) + (0.16 × 4/6) = **0.667** |
+| Score | Color | Case | Calculation |
+|---|---|---|---|
+| 0.85 or more | 🟢 | All 6 agree, math passes for 1 | `(0.84 × 6/6) + (0.16 × 1/6) = 0.867` |
+| | | All 6 agree, math passes for all 6 | `(0.84 × 6/6) + (0.16 × 6/6) = 1.000` |
+| 0.70 to 0.85 | 🟡 | All 6 agree, no math passes | `(0.84 × 6/6) + (0.16 × 0/6) = 0.840` |
+| | | 5 of 6 agree, no math passes | `(0.84 × 5/6) + (0.16 × 0/6) = 0.700` |
+| | | 5 of 6 agree, math passes for all 5 | `(0.84 × 5/6) + (0.16 × 5/6) = 0.833` |
+| Below 0.70 | 🔴 | Split: best case is 4 of 6, math passes for all 4 | `(0.84 × 4/6) + (0.16 × 4/6) = 0.667` |
+| Total only | 🟢 | Matches the QR code, 1 agent, no math passes | `(0.84 × 1/6) + (0.16 × 0/6) + 1.00 = 1.140` |
+| | | Matches the QR code, all 6 agree, all math passes | `(0.84 × 6/6) + (0.16 × 6/6) + 1.00 = 2.000` |
 
 So agreement is what weighs the most, but agreement alone is not enough for green: the numbers have to add up for at least one agent.
 
